@@ -1,2 +1,0 @@
-# SUDOKU
-My Sudoku game
